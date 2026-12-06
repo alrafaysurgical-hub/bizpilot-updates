@@ -1,7 +1,7 @@
 # BizPilot One — App Updates
 
 Download the latest Android app:
-**[BizPilot One (latest APK)](https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.25.8.apk)**
+**[BizPilot One (latest APK)](https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.25.9.apk)**
 
 - The app reads `latest.json` to show "Update available".
 - Every APK here is signed with the same permanent BizPilot key, so it installs as an
