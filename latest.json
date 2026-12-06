@@ -1,0 +1,7 @@
+{
+  "versionCode": 44,
+  "versionName": "1.25.8",
+  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.25.8.apk",
+  "sha256": "bd07de930f109eb3a739518cf335ecdd3078a476e38a131ba6ef31033c63be9d",
+  "notes": "Automatic daily backup to a folder you choose (keeps 14 files)\nDaily cloud backup when signed in\nUpdate message when a new version is available\nApp Lock with PIN, fingerprint and Forgot PIN"
+}
