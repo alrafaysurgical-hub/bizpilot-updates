@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "1.26.0",
-  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.26.0.apk",
-  "sha256": "520379693cfe5642dc13610a097fed6f39c859950997c5fee9a4ccfe77936e08",
-  "notes": "Evening business summary notification with stock alerts\nUp to 12 Home Quick Actions in your own order\nPin and hide menu items in the side panel\nDark mode\nLong-press the app icon for New Bill, Take Payment, Scan\nPay & Activate your plan from the Plans page"
+  "versionCode": 47,
+  "versionName": "1.27.0",
+  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.27.0.apk",
+  "sha256": "b28a72b38b03ecc86c24ce66cb882f739f099db38795a92f6ee76b68b8950f2b",
+  "notes": "New, easier Pay & Activate form\nSearch everything from the top bar\nShare your price list on WhatsApp or as a PDF\nSalesman commission report\nScan a supplier bill with the camera\nUrdu menus (Settings > Appearance)\nHome-screen widget and invite-a-friend rewards"
 }
