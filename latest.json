@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "1.29.0",
-  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.29.0.apk",
-  "sha256": "0a0227cc421c6121a2a971c9391ca3df6e1a9eaa8f4ff79abdf96e025d6d8079",
-  "notes": "New Help & Support: WhatsApp support, Report a problem, Privacy Policy and Terms\nClearer Privacy & Security page\nGet started steps for new businesses\nBackup warning only when needed\nSame money and date format everywhere\nCleaner More menu: unfinished tools hidden (turn on in Customize)"
+  "versionCode": 52,
+  "versionName": "1.30.0",
+  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.30.0.apk",
+  "sha256": "4dfc1ac47497b3cd6705d8f78136dd39c9346e906de25dbc4baa779deed11485",
+  "notes": "QR code on every bill\nUrdu bills: English, Urdu or both (PDF Templates)\nTax invoice: TAX INVOICE with STRN, customer NTN/STRN on bills\nNew matching icons across the app"
 }
