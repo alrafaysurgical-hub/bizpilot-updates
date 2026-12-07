@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "1.28.0",
-  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.28.0.apk",
-  "sha256": "c582371d1db51c7c59bb9ccc97fa0531c1fb21d5c1580ddeb16583b4c501b25e",
-  "notes": "New Easy Mode (Asan Mode): big Sale and Udhaar Khata buttons\nCounter sale with + / − calculator, receipt on WhatsApp, PDF or Print\nUdhaar Khata with WhatsApp reminders\nEasy Items, Kharcha, Khareed and a simple Report\nUndo after saving or deleting\nText size: Small / Normal / Large\nBusiness setup by type, and more Urdu"
+  "versionCode": 49,
+  "versionName": "1.28.1",
+  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.28.1.apk",
+  "sha256": "1b3ab80c7ad15b6e227cf9a7112eafcf609ac5ba177076f88a0519eda09bd267",
+  "notes": "Fix: Take Payment / Add Sale bar no longer covers the bottom menu\nApp mode and Text size now next to Appearance in Settings\nNew Easy Mode (Asan Mode): big Sale and Udhaar Khata buttons\nCounter sale with + / − calculator, receipt on WhatsApp, PDF or Print\nUdhaar Khata with WhatsApp reminders\nEasy Items, Kharcha, Khareed and a simple Report\nUndo after saving or deleting\nText size: Small / Normal / Large\nBusiness setup by type, and more Urdu"
 }
