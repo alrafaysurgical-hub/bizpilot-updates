@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "1.27.0",
-  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.27.0.apk",
-  "sha256": "b28a72b38b03ecc86c24ce66cb882f739f099db38795a92f6ee76b68b8950f2b",
-  "notes": "New, easier Pay & Activate form\nSearch everything from the top bar\nShare your price list on WhatsApp or as a PDF\nSalesman commission report\nScan a supplier bill with the camera\nUrdu menus (Settings > Appearance)\nHome-screen widget and invite-a-friend rewards"
+  "versionCode": 48,
+  "versionName": "1.28.0",
+  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.28.0.apk",
+  "sha256": "c582371d1db51c7c59bb9ccc97fa0531c1fb21d5c1580ddeb16583b4c501b25e",
+  "notes": "New Easy Mode (Asan Mode): big Sale and Udhaar Khata buttons\nCounter sale with + / − calculator, receipt on WhatsApp, PDF or Print\nUdhaar Khata with WhatsApp reminders\nEasy Items, Kharcha, Khareed and a simple Report\nUndo after saving or deleting\nText size: Small / Normal / Large\nBusiness setup by type, and more Urdu"
 }
