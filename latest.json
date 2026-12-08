@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "1.30.0",
-  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.30.0.apk",
-  "sha256": "4dfc1ac47497b3cd6705d8f78136dd39c9346e906de25dbc4baa779deed11485",
-  "notes": "QR code on every bill\nUrdu bills: English, Urdu or both (PDF Templates)\nTax invoice: TAX INVOICE with STRN, customer NTN/STRN on bills\nNew matching icons across the app"
+  "versionCode": 53,
+  "versionName": "1.31.0",
+  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.31.0.apk",
+  "sha256": "b6619e6f6f0072a3052ed75c1819b1f90021cddbe5c706bcdbc4fd96a214503c",
+  "notes": "Urdu PDF bills now follow the app language\nScan barcode to add items to a sale\nRemind all udhaar customers on WhatsApp\nOrder low stock from your supplier\nEasy Mode: customer returns\nWide company logos on bills\nBalance Due on bills"
 }
