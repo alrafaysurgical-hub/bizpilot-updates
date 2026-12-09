@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "1.32.2",
-  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.32.2.apk",
-  "sha256": "f78c98d24772fe5ab3f45f23f4c6770fb499937d8fe5d4a42790646b5887c1a3",
-  "notes": "Stock + / − buttons fixed\nStock stops at 0 when sold out; + then adds 1, 2, 3\nNo sign-in screen flash after unlocking\nTrial message no longer flashes for paid users\nSizes and colours, udhaar return dates, Google Drive backup"
+  "versionCode": 57,
+  "versionName": "1.32.3",
+  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.32.3.apk",
+  "sha256": "32a3c8910e1a5533e33db8801ebac3312c04acf09d7797ade6115ad8ec7756cc",
+  "notes": "Stock + / − buttons on the Stock page and inside each product row\nStock stops at 0 when sold out; + then adds 1, 2, 3\nNo sign-in screen flash after unlocking\nTrial message no longer flashes for paid users\nSizes and colours, udhaar return dates, Google Drive backup"
 }
