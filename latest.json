@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "1.32.0",
-  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.32.0.apk",
-  "sha256": "9d5cc8dd7c2d7926af5405f7a066946a2107c5538c2cf807fc1067b889770c07",
-  "notes": "Sizes and colours for clothes and shoes\nQuick + / − stock buttons\nUdhaar return dates and today's collections\nChange many prices together\nGoogle Drive backup in your own Drive\nKhata PDF, expiry alert and day summary\nUpdates now install inside the app"
+  "versionCode": 55,
+  "versionName": "1.32.1",
+  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.32.1.apk",
+  "sha256": "0a267cd0d7c4f5bf0d34ecee95b2b5c20eba1c5681a86c0af9f172479ca18108",
+  "notes": "Trial message no longer flashes for paid users\nMinus stock is explained, with one tap to make it 0\nSizes and colours, quick + / − stock buttons\nUdhaar return dates and today's collections\nGoogle Drive backup in your own Drive"
 }
