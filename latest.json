@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "1.31.0",
-  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.31.0.apk",
-  "sha256": "b6619e6f6f0072a3052ed75c1819b1f90021cddbe5c706bcdbc4fd96a214503c",
-  "notes": "Urdu PDF bills now follow the app language\nScan barcode to add items to a sale\nRemind all udhaar customers on WhatsApp\nOrder low stock from your supplier\nEasy Mode: customer returns\nWide company logos on bills\nBalance Due on bills"
+  "versionCode": 54,
+  "versionName": "1.32.0",
+  "apkUrl": "https://raw.githubusercontent.com/alrafaysurgical-hub/bizpilot-updates/main/apk/BizPilot-One-v1.32.0.apk",
+  "sha256": "9d5cc8dd7c2d7926af5405f7a066946a2107c5538c2cf807fc1067b889770c07",
+  "notes": "Sizes and colours for clothes and shoes\nQuick + / − stock buttons\nUdhaar return dates and today's collections\nChange many prices together\nGoogle Drive backup in your own Drive\nKhata PDF, expiry alert and day summary\nUpdates now install inside the app"
 }
