@@ -1,6 +1,6 @@
 # Bizpiolet (BizPilot One) — Privacy Policy
 
-Last updated: 9 December 2026
+Last updated: 12 December 2026
 
 Bizpiolet is a billing, stock and khata (accounts) app for shops and small businesses.
 
@@ -11,6 +11,7 @@ Bizpiolet is a billing, stock and khata (accounts) app for shops and small busin
 - **Subscription status:** whether your Monthly/Yearly plan is active. Plans bought in the Google Play version are paid through Google Play; we do not receive your card or bank details.
 - **Free-trial check:** a one-way scrambled code made from your phone, so a free trial is given once per phone. It cannot be turned back into a phone number or ID.
 - **Problem reports:** if the app hits an error, a short technical note (app version, screen, error text) is saved. It contains no bills, items, names or amounts.
+- **App usage time:** while the app is open, it saves only the last time you used it and how many minutes you used it today. This helps us give support and see if the app is working for you. It does not include your bills, items, customers, amounts, the screens you open or the buttons you press.
 - **Google Drive backup (optional):** if you turn it on, backup files are saved in *your own* Google Drive. The app can only see the files it created there.
 
 ## What we do not do
